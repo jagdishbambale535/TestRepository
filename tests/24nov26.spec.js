@@ -2,7 +2,7 @@ const {test,expect,request} = require('@playwright/test');
 
 test('practiceTest24nov26', async ({browser})=>
 {
- //Code uodate for git commit
+ //Code uodate for git
     const slowExpect = expect.configure({timeout:10_000});
     const context = await browser.newContext();
     const page = await context.newPage();
