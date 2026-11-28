@@ -24,6 +24,7 @@ test.beforeAll(async ()=>
 test ('25nov26', async () => {
 
     const pass = "JBambale@0112";
+    //Adding this in git
 
     const browser = await chromium.launch();
     const page = await browser.newPage();
