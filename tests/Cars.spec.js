@@ -1,3 +1,5 @@
+// Testing automatic Jenkins CI execution using Poll SCM
+
 const { test, expect, request } = require('@playwright/test');
 
 test('cars', async ({ page }) => {
