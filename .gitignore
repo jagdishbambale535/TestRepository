@@ -1,0 +1,25 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+# Authentication state files
+storageState*.json
+stoargeState*.json
+
+# Allure reports
+allure-report/
+allure-results/
+
+# Local AI configuration
+.claude/
+
+# Environment files
+.env.*
+!.env.example

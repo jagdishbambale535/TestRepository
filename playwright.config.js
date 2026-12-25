@@ -1,0 +1,30 @@
+// @ts-check
+import { defineConfig, devices, expect } from '@playwright/test';
+
+const Config = ({
+  testDir: './tests',
+  timeout : 80*10000,
+  expect : {
+    timeout : 10_000,
+  },
+  reporter : 'html',
+  retries : 0,
+  use: {
+    browserName : 'chromium',
+    headless : true,
+    screenshot : 'on',
+    trace : 'on',
+  },
+
+  // projects :[
+  //   {
+  //     name: 'webkit',
+  //     use:{
+  //       ...devices['iPhone 17 Pro'],
+  //     }
+  //   }
+  // ]
+});
+module.exports = Config
+
+
