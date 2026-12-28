@@ -17,7 +17,7 @@ pipeline {
 
         stage('Run Playwright Tests') {
             steps {
-                bat 'npm run cars'
+                bat 'npm run Bug-102'
             }
         }
     }
