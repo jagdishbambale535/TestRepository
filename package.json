@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "regression": "npx playwright test tests/Assignment2.spec.js",
-    "cars": "npx playwright test tests/Cars.spec.js"
+    "cars": "npx playwright test tests/Cars.spec.js",
+    "Bug-102" : "npx playwright test tests/BUG-102-cart-validation.spec.js",
+    "APIdubg" :"npx playwright test tests/API_Part1.spec.js"
   },
   "keywords": [],
   "author": "",
