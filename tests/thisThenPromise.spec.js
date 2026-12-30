@@ -1,6 +1,6 @@
 const { test, chromium } = require('@playwright/test');
 
-test("this is then @regression",  ({browser})=>{
+test("this is then",  ({browser})=>{
 chromium.launch().then(browser => {
     return browser.newPage().then(page => {
         return page.goto('https://www.youtube.com/')
