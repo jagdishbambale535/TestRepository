@@ -2,12 +2,11 @@
 
 const { test, expect, request } = require('@playwright/test');
 
-test('cars', async ({ page }) => {
+test('cars @regression', async ({ page }) => {
     await page.goto('https://www.carwale.com/maruti-suzuki-cars');
 
     const brezza = page.getByRole('heading', { name: 'Maruti Brezza' });
     await brezza.waitFor();
     await brezza.click();
 
-    await page.pause();
 });

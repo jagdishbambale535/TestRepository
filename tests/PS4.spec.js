@@ -18,7 +18,7 @@ console.log(token);
 })
 
 
-test('Practice first TC', async ({page})=>
+test('Practice first TC @regression', async ({page})=>
 {
 
     await page.addInitScript(value =>
@@ -39,7 +39,6 @@ test('Practice first TC', async ({page})=>
     console.log(await page.locator('.card-body b').first().textContent());
     const alltitles = await page.locator('.card-body b').allTextContents();
     console.log(alltitles);
-    await page.pause();
 
 
 });

@@ -15,7 +15,7 @@ test.beforeAll(async ({request})=>{
 
 });
 
-test("Addint Script 2", async ({page})=>{
+test("Addint Script 2 @regression", async ({page})=>{
 
     await page.addInitScript(value=>{
         window.localStorage.setItem('token',value)
@@ -23,5 +23,4 @@ test("Addint Script 2", async ({page})=>{
 
     await page.goto("https://rahulshettyacademy.com/client/#/dashboard/dash");
 
-    await page.pause();
 })

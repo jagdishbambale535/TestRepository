@@ -1,6 +1,6 @@
 const {test , expect} = require('@playwright/test');
 
-test('blinking text', async ({page})=>
+test('blinking text @regression', async ({page})=>
 {
     //i am adding this file in test branch - resolving the conflicts
 

@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-test('BUG-102: Verify shopping cart total', async ({ page }) => {
+test('BUG-102: Verify shopping cart total @regression', async ({ page }) => {
 
     await page.goto('https://www.saucedemo.com/');
 
