@@ -9,6 +9,7 @@ const Config = ({
   },
   reporter : 'html',
   retries : 0,
+  workers: process.env.CI ? 2 : '50%',
   use: {
     browserName : 'chromium',
     headless : true,
