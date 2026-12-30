@@ -13,8 +13,8 @@ const Config = ({
   use: {
     browserName : 'chromium',
     headless : true,
-    screenshot : 'on',
-    trace : 'on',
+    screenshot : 'only-on-failure',
+    trace : 'retain-on-failure',
   },
 
   // projects :[
