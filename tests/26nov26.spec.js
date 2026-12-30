@@ -27,7 +27,7 @@ test.beforeAll(async () => {
     console.log('Token:', token);
 });
 
-test('Get Events API', async ({ request }) => {
+test('Get Events API @regression', async ({ request }) => {
 
     const response = await request.get(
         'https://api.eventhub.rahulshettyacademy.com/api/events?category=Conference&city=Bangalore&search=summit&page=1&limit=10',

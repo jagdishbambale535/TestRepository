@@ -1,6 +1,6 @@
 const {test,expect,request} = require('@playwright/test');
 
-test('practiceTest24nov26', async ({browser})=>
+test('practiceTest24nov26 @regression', async ({browser})=>
 {
  //Code uodate for git
     const slowExpect = expect.configure({timeout:10_000});
@@ -47,9 +47,5 @@ test('practiceTest24nov26', async ({browser})=>
 
     const framePage = page.frameLocator('#courses-iframe');
     await framePage.locator('li a[href="lifetime-access"]:visible').click();
-    await page.pause();
-
-     
-
 
 });
