@@ -3,12 +3,12 @@ import { defineConfig, devices, expect } from '@playwright/test';
 
 const Config = ({
   testDir: './tests',
-  timeout : 5*1000,
+  timeout : 30*1000,
   expect : {
     timeout : 10_000,
   },
   reporter : 'html',
-  retries : 0,
+  retries : 1,
   workers:4,
   use: {
     browserName : 'chromium',

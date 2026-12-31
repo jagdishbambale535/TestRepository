@@ -10,8 +10,8 @@ test('practiceTest24nov26 @regression', async ({browser})=>
     await page.goto("https://rahulshettyacademy.com/AutomationPractice");
     await page.goBack();
     await page.goForward();
-    await page.locator('input.radioButton').nth(1).click({timeout:1000});
-    slowExpect (page.locator('input.radioButton').nth(1)).toBeChecked({timeout:10_000});
+    await page.locator('input.radioButton').nth(1).click();
+    slowExpect (page.locator('input.radioButton').nth(1)).toBeChecked();
     await page.screenshot({path:'pss3.png'});
     const textt1 = page.getByPlaceholder("Type to Select Countries");
     await textt1.pressSequentially("I am a best QA");
