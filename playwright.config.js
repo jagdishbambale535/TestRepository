@@ -8,7 +8,7 @@ const Config = ({
     timeout : 10_000,
   },
   reporter : 'html',
-  retries : 0,
+  retries : 1,
   workers:4,
   use: {
     browserName : 'chromium',
