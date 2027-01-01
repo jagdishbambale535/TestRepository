@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 const { customtest } = require('../utils/fixtures');
 const noOrderPayload = { data: [], message: "No Orders" };
 
-customtest("this is networkIntercept7 @new", async ({ authinticatedPage }) => {
+customtest("this is networkIntercept7 @regression", async ({ authinticatedPage }) => {
     await authinticatedPage.route("https://rahulshettyacademy.com/api/ecom/order/get-orders-for-customer/*",
         async route => {
             const response = await route.fetch();

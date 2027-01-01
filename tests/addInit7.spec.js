@@ -13,7 +13,7 @@ test.beforeAll(async({request})=>{
         token = await loginResponseJson.token;
 })
 
-test("this is addint7 @new",async ({page})=>{
+test("this is addint7 @regression",async ({page})=>{
 
     await page.addInitScript(value=>{
         window.localStorage.setItem('token',value)

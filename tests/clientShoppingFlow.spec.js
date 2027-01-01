@@ -6,9 +6,6 @@ const password = 'JBambale@0112';
 const productName = 'ZARA COAT 3';
 
 test('customer can place an order and verify it in order history @regression', async ({ page }) => {
-    test.setTimeout(120_000);
-    page.setDefaultTimeout(10_000);
-    page.setDefaultNavigationTimeout(20_000);
 
     await page.goto(clientUrl);
     await page.getByPlaceholder('email@example.com').fill(email);
