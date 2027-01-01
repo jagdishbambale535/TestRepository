@@ -15,7 +15,7 @@ test.beforeAll(async({request})=>{
 })
 
 
-test("this is addinit8 @new",async ({page})=>{
+test("this is addinit8 @regression",async ({page})=>{
 
 await page.addInitScript(value=>{
     window.localStorage.setItem('token',value)

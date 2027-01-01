@@ -16,7 +16,7 @@ test.beforeAll(async ({ browser }) => {
 
 })
 
-test("this storageState 7 @new", async () => {
+test("this storageState 7 @regression", async () => {
     const page = await webContext.newPage();
     await page.goto(testData.BASE_URL);
 })

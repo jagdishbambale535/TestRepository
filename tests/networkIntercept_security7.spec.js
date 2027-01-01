@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-test("@new this is networkIntercept7", async ({ page }) => {
+test("@regression this is networkIntercept7", async ({ page }) => {
     await page.goto("https://rahulshettyacademy.com/client");
     await page.locator("#userEmail").fill("anshikaw@gmail.com");
     await page.locator("#userPassword").fill("Learning@830$3mK3");
